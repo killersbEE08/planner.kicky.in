@@ -117,14 +117,6 @@ button { font: inherit; color: inherit; }
 .film { position: relative; z-index: 2; margin-top: var(--s-8); }
 .film__frame { position: relative; margin: 0 auto; max-width: 1120px; padding: 10px; border-radius: var(--r-xl); background: rgba(255, 255, 255, 0.7); border: 1px solid rgba(255, 255, 255, 0.95); box-shadow: var(--shadow-film); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
 .film__frame video { width: 100%; aspect-ratio: 1616 / 908; object-fit: cover; border-radius: calc(var(--r-xl) - 10px); background: var(--cream-2); }
-.film__toggle { position: absolute; right: 26px; bottom: 26px; display: inline-flex; align-items: center; gap: 8px; min-height: 42px; padding: 0 16px 0 12px; border: 0; border-radius: var(--r-pill); background: rgba(27, 35, 64, 0.72); color: #fff; font-weight: 600; font-size: 0.875rem; cursor: pointer; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); transition: background-color 0.2s var(--ease); }
-.film__toggle:hover { background: rgba(27, 35, 64, 0.9); }
-.film__toggle .icon { width: 16px; height: 16px; }
-.film__toggle:focus-visible { border-radius: var(--r-pill); outline-color: #fff; }
-.film__toggle [data-when="paused"] { display: none; }
-.film__toggle[aria-pressed="true"] [data-when="paused"] { display: block; }
-.film__toggle[aria-pressed="true"] [data-when="playing"] { display: none; }
-html:not(.js) .film__toggle { display: none; }
 .hills { position: relative; z-index: 1; display: block; width: 100%; height: clamp(120px, 16vw, 230px); margin-top: calc(-1 * clamp(80px, 11vw, 160px)); }
 
 /* ---------- marquee of pages ---------- */
@@ -339,7 +331,6 @@ html:not(.js) .film__toggle { display: none; }
   .hero__actions .btn { flex: 1 1 100%; }
   .film__frame { padding: 6px; border-radius: 22px; }
   .film__frame video { border-radius: 16px; }
-  .film__toggle { right: 14px; bottom: 14px; }
   .tile--tall, .tile--third { grid-column: span 12; }
   .tile--wide { grid-template-columns: minmax(0, 1fr); }
   .tile--wide .tile__img { margin: 0 calc(-1 * var(--s-6)) calc(-1 * var(--s-6)); }

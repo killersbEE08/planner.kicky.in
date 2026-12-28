@@ -1,5 +1,5 @@
 /* Grove Planner website. Everything on the page works without this file; it adds the menu,
- * the film's pause button, the header shadow on scroll and the fade-in as sections arrive. */
+ * the film playing only while on screen, the header shadow on scroll and the fade-in as sections arrive. */
 
 // Header: a firmer background once the page has scrolled.
 const header = document.querySelector('[data-header]');
@@ -20,22 +20,11 @@ if (toggle && links) {
 
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// The film: plays muted on loop while on screen, stops off screen, under reduced motion or when paused.
-document.querySelectorAll('[data-film]').forEach((el) => {
-  const video = el.querySelector('video');
-  const btn = el.querySelector('[data-film-toggle]');
-  const label = btn.querySelector('span');
-  const s = { seen: false, held: reduce };
-  if (reduce) video.removeAttribute('autoplay');
-  const sync = () => {
-    if (s.seen && !s.held) video.play().catch(() => {}); else video.pause();
-    btn.setAttribute('aria-pressed', String(s.held));
-    label.textContent = s.held ? 'Play film' : 'Pause film';
-  };
-  btn.addEventListener('click', () => { s.held = !s.held; sync(); });
-  new IntersectionObserver(([e]) => { s.seen = e.isIntersecting; sync(); }, { threshold: 0.2 }).observe(el);
+// The film: plays muted on loop while on screen and stops off screen. Under reduced motion it stays on its first frame.
+document.querySelectorAll('[data-film] video').forEach((video) => {
+  if (reduce) { video.removeAttribute('autoplay'); video.pause(); return; }
+  new IntersectionObserver(([e]) => { if (e.isIntersecting) video.play().catch(() => {}); else video.pause(); }, { threshold: 0.2 }).observe(video);
 });
-
 // Fade sections in as they arrive. Content is visible if this never runs.
 if (!reduce && 'IntersectionObserver' in window) {
   const io = new IntersectionObserver((entries) => entries.forEach((e) => {

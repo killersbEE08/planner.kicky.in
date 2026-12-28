@@ -56,7 +56,7 @@ const footer = () => `
     <div class="footer-top">
       <div class="footer-brand">
         <a class="brand brand--light" href="/" aria-label="Grove Planner home"><img src="/assets/img/app-icon.svg" width="40" height="40" alt=""><span>Grove Planner</span></a>
-        <p>The planner that grows with you. Made with care by One1 Eleven Devs.</p>
+        <p>The planner that grows with you. Made with care by One1 Eleven Dev.</p>
         <a class="footer-mail" href="mailto:hello@princelabs.me">${icon('mail')}hello@princelabs.me</a>
       </div>
       <nav class="footer-col" aria-label="Product">
@@ -75,8 +75,8 @@ const footer = () => `
       </nav>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 One1 Eleven Devs. All rights reserved.</p>
-      <p>Grove Planner is a product of One1 Eleven Devs.</p>
+      <p>© 2026 One1 Eleven Dev. All rights reserved.</p>
+      <p>Grove Planner is a product of One1 Eleven Dev.</p>
     </div>
   </div>
 </footer>`;
