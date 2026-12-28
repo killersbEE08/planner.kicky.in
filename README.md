@@ -12,10 +12,7 @@ Links have no `.html`: kicky.in/privacy, /terms, /refund, /contact.
     npm run build      # writes the site to public/
     npm run dev        # preview at http://localhost:8788
 
-## Deploy to Cloudflare (first time)
-    wrangler login
-    wrangler pages project create kicky-landing --production-branch main
-    npm run deploy
-
-Then in the Cloudflare dashboard: Workers and Pages > kicky-landing > Custom domains >
-add `kicky.in` (and `www.kicky.in` if you want it). Every later change is just `npm run deploy`.
+## Deploy to Cloudflare
+The site is a Cloudflare Worker that serves the files in public/ (settings in `wrangler.toml`).
+Cloudflare is connected to the GitHub repo: every push to `main` builds and publishes the site.
+To deploy by hand instead: `wrangler login` once, then `npm run deploy`.

@@ -1,5 +1,16 @@
-﻿# Cloudflare Pages project for kicky.in (the Grove Planner website).
-# Build: node build.mjs   Deploy: wrangler pages deploy
-name = "kicky-landing"
-pages_build_output_dir = "public"
+# Cloudflare Worker for the Grove Planner website (static files only, no server code).
+# Cloudflare runs `npx wrangler deploy`, which first runs the build command below,
+# then uploads the public/ folder.
+# The name must match the Worker's name in the Cloudflare dashboard.
+name = "planner-kicky-in"
 compatibility_date = "2026-09-01"
+
+[build]
+command = "node build.mjs"
+
+[assets]
+directory = "./public"
+# /privacy serves privacy.html, and /privacy.html redirects to /privacy
+html_handling = "auto-trailing-slash"
+# unknown pages show public/404.html
+not_found_handling = "404-page"
