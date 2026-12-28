@@ -1,0 +1,266 @@
+<!--meta {"title": "Grove Planner", "headTitle": "Grove Planner: the life planner that grows with you", "ogTitle": "Grove Planner: the life planner that grows with you", "description": "Habits, tasks, goals, money and reading in one calm planner. Tick a habit and a flower opens on your tree. Sign in with Google and it syncs across your devices.", "path": "/", "nav": "", "preload": "/assets/img/film-poster.jpg"} -->
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero__inner">
+      <span class="kicker" data-reveal>{{icon:sprout}}Your habits grow a garden</span>
+      <h1 id="hero-title" data-reveal style="--d:1">The planner that <em>grows</em> with you</h1>
+      <p class="hero__lead" data-reveal style="--d:2">Habits, tasks, goals, money and reading in one calm place. Tick a habit and a flower opens on your tree.</p>
+      <div class="hero__actions" data-reveal style="--d:3">
+        <a class="btn btn--primary" href="{{APP}}">Open the planner{{icon:arrow-right:icon--move}}</a>
+        <a class="btn btn--ghost" href="#film">{{icon:play}}Watch the film</a>
+      </div>
+      <ul class="hero__facts" data-reveal style="--d:4">
+        <li>{{icon:shield-check}}Sign in with Google</li>
+        <li>{{icon:laptop}}Laptop, tablet and phone</li>
+        <li>{{icon:cloud-check}}Syncs on every device</li>
+      </ul>
+    </div>
+
+    <div class="wrap film" id="film" data-reveal style="--d:3">
+      <figure class="film__frame" data-film>
+        <video src="/assets/img/film.mp4" poster="/assets/img/film-poster.jpg" width="1616" height="908" autoplay muted loop playsinline preload="metadata" aria-label="A 20-second tour of Grove Planner: the morning garden, the habit cards, a glass of water being poured, the reading shelf and the orchard."></video>
+        <button class="film__toggle" type="button" data-film-toggle aria-pressed="false">
+          <svg class="icon" data-when="playing" aria-hidden="true"><use href="#i-pause"/></svg>
+          <svg class="icon" data-when="paused" aria-hidden="true"><use href="#i-play"/></svg>
+          <span>Pause film</span>
+        </button>
+      </figure>
+    </div>
+
+    <svg class="hills" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 130 C 240 70 420 70 640 110 S 1080 170 1440 90 L1440 240 L0 240 Z" fill="#b9d3a8"/>
+      <path d="M0 170 C 260 120 520 140 760 165 S 1200 190 1440 140 L1440 240 L0 240 Z" fill="#9cc08b"/>
+      <path d="M0 210 C 300 180 640 190 900 205 S 1260 220 1440 200 L1440 240 L0 240 Z" fill="#f6f0e7"/>
+    </svg>
+  </section>
+
+  <section class="marquee" aria-label="Pages inside Grove Planner">
+    <p class="marquee__label">Fifteen pages that work together</p>
+    <div class="marquee__viewport" tabindex="0" aria-label="Pages in the planner, scrolling">
+      <div class="marquee__track">
+        <span>{{icon:sun}}Today</span><span>{{icon:check}}Habits</span><span>{{icon:calendar}}Calendar</span><span>{{icon:timer}}Day plan</span><span>{{icon:target}}Goals</span><span>{{icon:wallet}}Finances</span><span>{{icon:book-open}}Library</span><span>{{icon:heart-pulse}}Health</span><span>{{icon:image}}Vision board</span><span>{{icon:sticky-note}}Notes</span><span>{{icon:notebook-pen}}Journal</span><span>{{icon:grid-2x2}}Year in dots</span><span>{{icon:refresh-cw}}Weekly resets</span><span>{{icon:trophy}}Trophies</span><span>{{icon:trees}}Orchard</span>
+        <span aria-hidden="true">{{icon:sun}}Today</span><span aria-hidden="true">{{icon:check}}Habits</span><span aria-hidden="true">{{icon:calendar}}Calendar</span><span aria-hidden="true">{{icon:timer}}Day plan</span><span aria-hidden="true">{{icon:target}}Goals</span><span aria-hidden="true">{{icon:wallet}}Finances</span><span aria-hidden="true">{{icon:book-open}}Library</span><span aria-hidden="true">{{icon:heart-pulse}}Health</span><span aria-hidden="true">{{icon:image}}Vision board</span><span aria-hidden="true">{{icon:sticky-note}}Notes</span><span aria-hidden="true">{{icon:notebook-pen}}Journal</span><span aria-hidden="true">{{icon:grid-2x2}}Year in dots</span><span aria-hidden="true">{{icon:refresh-cw}}Weekly resets</span><span aria-hidden="true">{{icon:trophy}}Trophies</span><span aria-hidden="true">{{icon:trees}}Orchard</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section grow" aria-labelledby="grow-title">
+    <div class="wrap split">
+      <div class="split__text" data-reveal>
+        <h2 id="grow-title">A seed in January. A tree by <em>December.</em></h2>
+        <p>Grove turns small daily wins into something you can see. Your tree grows through nine stages, and it never shrinks.</p>
+        <ol class="steps">
+          <li><span class="badge">{{icon:check:icon--lg}}</span><div><b>Tick a habit</b><span>Each habit you finish today opens a glowing flower.</span></div></li>
+          <li><span class="badge">{{icon:sprout:icon--lg}}</span><div><b>Watch it grow</b><span>Tasks, pages read and workouts all feed your tree.</span></div></li>
+          <li><span class="badge">{{icon:refresh-cw:icon--lg}}</span><div><b>Miss a day, lose nothing</b><span>Missed days never undo your growth. Pick up where you left off.</span></div></li>
+        </ol>
+      </div>
+      <div class="split__media" data-reveal style="--d:1">
+        <figure class="shot shot--tilt">
+          <img src="/assets/img/young-tree.jpg" width="2000" height="1389" alt="The Today page in Grove Planner: a sunny garden with flowers in bloom, above the day’s habits" loading="lazy">
+          <figcaption class="float-chip float-chip--a">{{icon:sprout}}4 of 10 in bloom</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="day" id="day" aria-labelledby="day-title">
+    <div class="day__intro">
+      <div class="wrap section-head section-head--center" data-reveal>
+        <span class="kicker">{{icon:sunrise}}From first coffee to lights out</span>
+        <h2 id="day-title">A day in <em>Grove</em></h2>
+        <p>Your planner’s sky moves from sunrise to starlight, with a page for every part of the day.</p>
+      </div>
+    </div>
+
+    <div class="moment moment--morning">
+      <div class="wrap split">
+        <div class="split__text" data-reveal>
+          <span class="time-tag">{{icon:sunrise}}Morning</span>
+          <h2>Start the day with a plan</h2>
+          <p>See today’s habits, water and to-dos at a glance. Type “dentist friday 3pm” and it files itself.</p>
+          <ul class="ticks">
+            <li>{{icon:check}}Habits with streaks and gentle reminders</li>
+            <li>{{icon:check}}Water, mood and an hour-by-hour day plan</li>
+          </ul>
+        </div>
+        <div class="split__media" data-reveal style="--d:1">
+          <figure class="shot shot--tilt"><img src="/assets/img/habits.jpg" width="2000" height="1389" alt="Habit cards for water, workouts, sleep and reading, each with its streak, beside a glass of water" loading="lazy"></figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="moment moment--noon">
+      <div class="wrap split split--flip">
+        <div class="split__text" data-reveal style="--d:1">
+          <span class="time-tag">{{icon:sun}}Afternoon</span>
+          <h2>Know where the money went</h2>
+          <p>A savings jar that fills as you save, monthly budgets and every subscription in one list.</p>
+          <ul class="ticks">
+            <li>{{icon:check}}Money in and out, sorted by category</li>
+            <li>{{icon:check}}Goals with steps, deadlines and progress</li>
+          </ul>
+        </div>
+        <div class="split__media" data-reveal>
+          <figure class="shot shot--tilt"><img src="/assets/img/finances.jpg" width="2000" height="1389" alt="The finances page: a savings jar beside a list of money in and money out" loading="lazy"></figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="moment moment--evening">
+      <div class="wrap split">
+        <div class="split__text" data-reveal>
+          <span class="time-tag">{{icon:sunset}}Evening</span>
+          <h2>Read a little, every night</h2>
+          <p>Log a few pages and watch your shelf fill up. Set a reading goal and see how far ahead you are.</p>
+          <ul class="ticks">
+            <li>{{icon:check}}A bookshelf of everything you finish</li>
+            <li>{{icon:check}}Sleep, steps, workouts and meals</li>
+          </ul>
+        </div>
+        <div class="split__media" data-reveal style="--d:1">
+          <figure class="shot shot--tilt"><img src="/assets/img/library.jpg" width="2000" height="1389" alt="The library page: the book being read, a reading goal and a wooden shelf of finished books" loading="lazy"></figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="moment moment--night">
+      <div class="wrap split split--flip">
+        <div class="split__text" data-reveal style="--d:1">
+          <span class="time-tag">{{icon:moon}}Night</span>
+          <h2>Close the day gently</h2>
+          <p>Write a line in your journal and see what bloomed today. Dark mode keeps it easy on the eyes.</p>
+          <ul class="ticks">
+            <li>{{icon:sparkles}}Journal prompts, mood and a focus timer</li>
+            <li>{{icon:sparkles}}Light and dark mode and thirteen colour themes</li>
+          </ul>
+        </div>
+        <div class="split__media" data-reveal>
+          <figure class="shot shot--tilt"><img src="/assets/img/today-night.jpg" width="2000" height="1389" alt="The Today page at night: the garden under a starry sky with a crescent moon" loading="lazy"></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section features" id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <h2 id="features-title">Everything you track, <em>finally</em> in one place</h2>
+        <p>Stop switching between a habit app, a budget sheet, a reading log and a notes app.</p>
+      </div>
+      <div class="bento">
+        <article class="tile tile--wide" data-reveal>
+          <div>
+            <span class="tile__icon">{{icon:target}}</span>
+            <h3>Goals you actually reach</h3>
+            <p>Break a big goal into small steps, give each one a date and see your progress ring fill.</p>
+          </div>
+          <div class="tile__img"><img src="/assets/img/goals.jpg" width="2000" height="1389" alt="Goals with steps, deadlines and progress rings" loading="lazy"></div>
+        </article>
+        <article class="tile tile--tall tile--leaf" data-reveal style="--d:1">
+          <span class="tile__icon">{{icon:smartphone}}</span>
+          <h3>In your pocket</h3>
+          <p>Open it in your phone’s browser and add it to your home screen. It feels like an app.</p>
+          <div class="tile__phone"><img src="/assets/img/today-mobile.jpg" width="780" height="1688" alt="Grove Planner’s Today page on a phone" loading="lazy"></div>
+        </article>
+        <article class="tile tile--third tile--sky" data-reveal>
+          <span class="tile__icon">{{icon:calendar}}</span>
+          <h3>Calendar and day plan</h3>
+          <p>Plans, birthdays and reminders, with an hour-by-hour view of your day.</p>
+        </article>
+        <article class="tile tile--third tile--rose" data-reveal style="--d:1">
+          <span class="tile__icon">{{icon:heart-pulse}}</span>
+          <h3>Health</h3>
+          <p>Sleep, steps, workouts, meals and a grocery list.</p>
+        </article>
+        <article class="tile tile--third tile--lilac" data-reveal>
+          <span class="tile__icon">{{icon:image}}</span>
+          <h3>Vision board</h3>
+          <p>Pin the photos of what you want and give each one a next step.</p>
+        </article>
+        <article class="tile tile--third tile--sand" data-reveal style="--d:1">
+          <span class="tile__icon">{{icon:trophy}}</span>
+          <h3>Trophies and quests</h3>
+          <p>Sixty trophies, daily quests and streaks to keep it fun.</p>
+        </article>
+        <article class="tile tile--third" data-reveal style="--d:2">
+          <span class="tile__icon">{{icon:grid-2x2}}</span>
+          <h3>Your year in dots</h3>
+          <p>Weekly and monthly resets, plus the whole year on one screen.</p>
+          <ul class="chips"><li>Weekly reset</li><li>Monthly reset</li><li>Focus timer</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust" id="privacy" aria-labelledby="trust-title">
+    <div class="wrap">
+      <div class="trust__card" data-reveal>
+        <div class="trust__intro">
+          <span class="kicker">{{icon:lock-keyhole}}Private by design</span>
+          <h2 id="trust-title">Your planner is yours <em>alone</em></h2>
+          <p>Your journal is personal. Grove keeps it that way.</p>
+          <a class="text-link" href="/privacy">Read the privacy policy{{icon:arrow-right}}</a>
+        </div>
+        <ul class="trust__grid">
+          <li>{{icon:lock}}<b>Only you can open it</b><span>Your planner is locked to your Google sign-in. Nobody else can read it.</span></li>
+          <li>{{icon:shield-check}}<b>No ads, no trackers</b><span>We never sell your data or use it for advertising.</span></li>
+          <li>{{icon:download}}<b>Take it with you</b><span>Download a full backup of your planner from Settings at any time.</span></li>
+          <li>{{icon:x}}<b>Delete means delete</b><span>Delete your account and your planner and photos are erased for good.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq__layout">
+      <div class="section-head" data-reveal>
+        <h2 id="faq-title">Questions, <em>answered</em></h2>
+        <p>Something else on your mind? Write to <a href="mailto:hello@princelabs.me">hello@princelabs.me</a>.</p>
+      </div>
+      <div class="faq__list" data-reveal style="--d:1">
+        <details>
+          <summary>Does it work on my phone and laptop?{{icon:chevron-down}}</summary>
+          <p>Yes. Grove runs in any modern browser on laptop, tablet and phone. Sign in with the same Google account and your planner is on every device.</p>
+        </details>
+        <details>
+          <summary>Do I need to install anything?{{icon:chevron-down}}</summary>
+          <p>No. Open app.kicky.in and sign in. On your phone you can add it to your home screen so it opens like an app.</p>
+        </details>
+        <details>
+          <summary>What does Grove get from my Google account?{{icon:chevron-down}}</summary>
+          <p>Only your name, email address and profile photo, to sign you in. Grove never sees your Gmail, Drive, contacts or calendar.</p>
+        </details>
+        <details>
+          <summary>Who can read my journal?{{icon:chevron-down}}</summary>
+          <p>Only you. Your planner is tied to your account, and our security rules stop anyone else from opening it.</p>
+        </details>
+        <details>
+          <summary>Can I take my data out, or delete it?{{icon:chevron-down}}</summary>
+          <p>Yes. Download a backup from Settings any time. Choose Delete my account and your planner and photos are erased.</p>
+        </details>
+        <details>
+          <summary>How do refunds work?{{icon:chevron-down}}</summary>
+          <p>If you buy something and change your mind, email us within 7 days for a full refund. See the <a href="/refund">refund policy</a>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta__card" data-reveal>
+        <div class="cta__text">
+          <h2 id="cta-title">Plant your first seed <em>today</em></h2>
+          <p>One small thing a day is enough. Your planner is ready when you are.</p>
+          <div class="hero__actions" style="justify-content:flex-start">
+            <a class="btn btn--primary" href="{{APP}}">Open Grove Planner{{icon:arrow-right:icon--move}}</a>
+          </div>
+        </div>
+        <figure class="cta__shot"><img src="/assets/img/today-desktop.jpg" width="2000" height="1389" alt="" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+</main>

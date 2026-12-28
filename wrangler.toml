@@ -1,0 +1,5 @@
+﻿# Cloudflare Pages project for kicky.in (the Grove Planner website).
+# Build: node build.mjs   Deploy: wrangler pages deploy
+name = "kicky-landing"
+pages_build_output_dir = "public"
+compatibility_date = "2026-09-01"
