@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const SRC = join(ROOT, 'src');
 const OUT = join(ROOT, 'public');
-const SITE = 'https://kicky.in';
+const SITE = 'https://planner.kicky.in';
 const APP = 'https://app.kicky.in';
 const VERSION = Date.now().toString(36);
 

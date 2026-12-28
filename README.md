@@ -1,7 +1,7 @@
-# kicky.in: Grove Planner website
+# planner.kicky.in: Grove Planner website
 
 Landing page plus privacy, terms, refund and contact pages, hosted on Cloudflare Pages.
-Links have no `.html`: kicky.in/privacy, /terms, /refund, /contact.
+Links have no `.html`: planner.kicky.in/privacy, /terms, /refund, /contact.
 
 ## Edit
 - Page text: `src/pages/*.html` (the shared header and footer live in `build.mjs`)
